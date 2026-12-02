@@ -59,7 +59,7 @@
 /* Peripheral interrupt configuration structure */
 const cy_stc_sysint_t IRQ_CFG_PERIPHERAL =
 {
-    .intrSrc  = ((NvicMux5_IRQn << 16) | tcpwm_0_interrupts_1_IRQn),
+    .intrSrc  = (cy_sysint_int_src_t)((NvicMux5_IRQn << CY_SYSINT_INTRSRC_MUXIRQ_SHIFT) | tcpwm_0_interrupts_1_IRQn),
     .intrPriority = 3UL
 };
 
